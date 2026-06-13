@@ -1,0 +1,47 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/soft_yellow"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- CARD STYLE -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="@color/yellow_primary"
+        android:padding="16dp"
+        android:layout_margin="10dp"
+        android:elevation="6dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:id="@+id/editUnit"
+            android:hint="Enter units"
+            android:inputType="number"
+            android:backgroundTint="@color/black"
+            android:textColor="@color/black"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/editRebate"
+            android:hint="Enter rebate (0-5)"
+            android:inputType="number"
+            android:backgroundTint="@color/black"
+            android:textColor="@color/black"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnSave"
+            android:text="Save Changes"
+            android:backgroundTint="@color/yellow_primary"
+            android:textColor="@color/black"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+
+</LinearLayout>
